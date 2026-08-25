@@ -1,0 +1,35 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+*** Add File: /home/ubuntu/FieldRise.RunaGirl8215/README.md
+# Café Series — Runa-Girl8215
+
+FieldRise Musicの**Café Series**公式サイト用ソースです。作業・読書・集中・静かな日常に寄り添うBGMラインとして、代表曲「cafe」と公式YouTube／TikTokへの導線を中心に構成しています。
+
+## 開発方法
+
+Node.js 20以降を用意し、次のコマンドでローカル起動します。
+
+```bash
+npm install
+npm run dev
+```
+
+本番用の静的ファイルは次のコマンドで生成します。
+
+```bash
+npm run build
+```
+
+## 画像アセットについて
+
+デザインに用いる画像は、現在公開中のCafé Seriesサイトの安定したストレージURLを参照しています。元画像を差し替える際は、`src/pages/Home.tsx` の `assets` 定義を更新してください。
+
+## 運用資料
+
+`content/` には、低頻度投稿を前提にしたYouTube導線・Café Series訴求の運用資料を収録しています。
+
+## 権利表記
+
+© 2026 FieldRise / Runa-Girl8215. All rights reserved.
